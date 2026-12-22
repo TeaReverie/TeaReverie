@@ -30,7 +30,7 @@ ${\text{\color{#D6AEFF} ✄ — — — — — — — — — — — — — 
 <p align="Left">
 .𖥔 Do not interact if you hide/cut ties with my close friends for no reason just because I'm friends with them. And those who have lack of empathy or sympathy, I don't wanna drain myself trying to understand you.
 <p align="Left">
-.𖥔 Flins x Illuga, XiaoVen, ArleFuri, and DottoScara... Heavy DNI unless close friend(s) sorry.
+.𖥔 Flins x Illuga, XiaoVen, ArleFuri, and DottoScara... Heavy DNI unless close friend(s) sorry. one more thing, Rafayel x other LIs, sorry but it actually makes me uncomfortable so even if we're close or not be careful abt bringing it up to me as I'd stop being talkative if it's brought up or would distance 
 <p align="center">
 </div>
 <p align="center">
