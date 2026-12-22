@@ -22,7 +22,7 @@ ${\text{\color{#D6AEFF} ✄ — — — — — — — — — — — — — 
   <div align="center">
 <details> <summary> ${\text{\color{#B6A7FF} 𝙱𝚘𝚞𝚗𝚍𝚊𝚛𝚒𝚎𝚜   }}$</summary>
 <p align="left">
-    .𖥔 Very Selective/Mirrorsharing yume to Rafayel as I did not want to interact with toxic fans of his and nonsharing Rafayel yumes as I respect their choice and would rather not interact too (⁠´⁠；⁠ω⁠；⁠｀⁠)
+    .𖥔 Nonsharing yume to Rafayel (unless close/already friends) as I did not want to interact with toxic fans of his and nonsharing Rafayel yumes well I respect their choice and boundaries so I would rather not interact too (⁠´⁠；⁠ω⁠；⁠｀⁠)
 <p align="Left">
 .𖥔 I freely hide people to avoid unnecessary drama especially those who cannot be responsible to face us, let alone confront/reach out to me or my friends when a misunderstanding occured, as you chose to spread misinformation behind my back or my friends.
 <p align="Left">
@@ -39,11 +39,11 @@ ${\text{\color{#D6AEFF} ✄ — — — — — — — — — — — — — 
   <details>
     <summary> ${\text{\color{#B6A7FF} 𝙸𝚗𝚝𝚎𝚛𝚊𝚌𝚝𝚒𝚘𝚗 }}$</summary>
 <p align="left">
-    ۶۟ৎ • I don't mind any interaction as I freely welcome int and heavily encourage C+H even if not in my name, feel free to do so, unless I have DNIs on my name but that rarely happens unless not really in the good mood.
+    ۶۟ৎ • I don't mind any interaction as I freely welcome int and heavily encourage C+H even if it's not in my name, feel free to do so unless I have DNIs on my name but that rarely happens unless not really in the good mood.
 <p align="left">
-    ۶۟ৎ • I'm fine with Rafayel girlies/yumes just proceed with caution when interacting while I'm still warming up and trying to get comfortable just don't be weird around me and we'll get along perfectly fine! but if you're a nonsharing, it's fine you can block me if you don't wanna see me, I respect boundaries.
+    ۶۟ৎ • I'm fine with supporting Rafayel girlies/yumes since despite being a nonsharing I still support others, I know it sounds confusing and doesn't make sense but to explain it: I like to support despite being a nonsharing but I'd rather not hear you talk about Rafayel 24/7... if that make sense...? idk but yeah just proceed with caution when interacting around me and we'll get along perfectly fine! but if you're a nonsharing too it's fine, you can block me if you don't wanna see me and I respect that.
 <p align="left">
-    ۶۟ৎ • I love and play Love And Deepspace, feel free to interact with me 🥹, I love interacting with lads girlies but again, don't be weird or start comparing which LI is better because I'll most likely won't talk to you much or worse, get block by me. I prefer our interactions light and respectful! I'm not really hard to get along with as long as you don't push boundaries
+    ۶۟ৎ • I love and play Love And Deepspace, feel free to interact with me 🥹, I love interacting with other lads girlies but again don't be weird or start comparing which LI is better because I'll most likely won't talk to you much or worse, get block by me. I prefer our interactions light and respectful! I'm not really hard to get along with as long as you don't push boundaries
 </div>
 <p align="center">
         ₊˚ཐི( 🍰🖌️ ♡ 🐟🎨 )ཋྀ˚₊
