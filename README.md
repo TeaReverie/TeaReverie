@@ -39,7 +39,7 @@ ${\text{\color{#D6AEFF} ✄ — — — — — — — — — — — — — 
   <details>
     <summary> ${\text{\color{#B6A7FF} 𝙸𝚗𝚝𝚎𝚛𝚊𝚌𝚝𝚒𝚘𝚗 }}$</summary>
 <p align="left">
-    ۶۟ৎ • I don't mind any interaction as I freely welcome int and heavily encourage C+H even if it's not in my name, feel free to do so unless I have DNIs on my name but that rarely happens unless not really in the good mood.
+    ۶۟ৎ • I don't mind any interaction as I freely welcome int and heavily encourage C+H even if it's not in my name, feel free to do so unless I have DNIs on my name but that rarely happens unless not really in the good mood. I'm also mostly found at the genshin area (safe server #1) sitting with my friends but again idm C+H
 <p align="left">
     ۶۟ৎ • I'm fine with supporting Rafayel girlies/yumes since despite being a nonsharing I still support others, I know it sounds confusing and doesn't make sense but to explain it: I like to support despite being a nonsharing but I'd rather not hear you talk about Rafayel 24/7... if that make sense...? idk but yeah just proceed with caution when interacting around me and we'll get along perfectly fine! but if you're a nonsharing too it's fine, you can block me if you don't wanna see me and I respect that.
 <p align="left">
