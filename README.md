@@ -53,3 +53,6 @@ ${\text{\color{#D6AEFF} ✄ — — — — — — — — — — — — — 
    <table> <tr> <td> <img <img width="300" alt="1000106899" src="https://github.com/user-attachments/assets/4e5fbec3-7fb1-4dd8-9556-495e15746a8c" /> <p align="center"> Mahal kita </td> <td> </p> <img width="300" alt="1000106907" src="https://github.com/user-attachments/assets/f5ec6ad3-0271-4f48-ab24-20ece9e9c514" /> <p align="center"> je t'aime aussi </p> </td> </tr></table>
 <p align="center">
  ${\text{\color{#D6AEFF} you were written in me before I ever learned your name,}}$ ${\text{\color{#D6AEFF}soulmate is too soft a word for the string that tied my heart}}$ ${\text{\color{#D6AEFF} to yours.}}$
+<p align="center">
+    
+<p align="center">
