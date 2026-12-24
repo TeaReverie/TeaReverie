@@ -54,5 +54,5 @@ ${\text{\color{#D6AEFF} ✄ — — — — — — — — — — — — — 
 <p align="center">
  ${\text{\color{#D6AEFF} you were written in me before I ever learned your name,}}$ ${\text{\color{#D6AEFF}soulmate is too soft a word for the string that tied my heart}}$ ${\text{\color{#D6AEFF} to yours.}}$
 <p align="center">
-    
+    <img width="2756" height="2756" alt="1000106915" src="https://github.com/user-attachments/assets/a38f5ac6-7ff5-4f7b-a0e7-44d1617dbd88" />
 <p align="center">
