@@ -48,4 +48,6 @@ ${\text{\color{#D6AEFF} ✄ — — — — — — — — — — — — — 
 <p align="center">
         ₊˚ཐི( 🍰🖌️ ♡ 🐟🎨 )ཋྀ˚₊
 <p align="center">
-<img width="1920" alt="4212acf357bb8ff2e1f6bc13b47bf8ae" src="https://github.com/user-attachments/assets/b9c06b58-cdbc-4945-b700-e8058e7dc383" 
+<img width="1920" alt="4212acf357bb8ff2e1f6bc13b47bf8ae" src="https://github.com/user-attachments/assets/b9c06b58-cdbc-4945-b700-e8058e7dc383"
+<p align="center">
+   <table> <tr> <td> <img <img width="300" alt="1000106899" src="https://github.com/user-attachments/assets/4e5fbec3-7fb1-4dd8-9556-495e15746a8c" /> <p align="center"> Mahal kita </td> <td> </p> <img width="300" alt="1000106907" src="https://github.com/user-attachments/assets/f5ec6ad3-0271-4f48-ab24-20ece9e9c514" /> <p align="center"> je t'aime aussi </p> </td> </tr></table>
