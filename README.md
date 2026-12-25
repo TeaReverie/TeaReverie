@@ -56,6 +56,4 @@ ${\text{\color{#D6AEFF} ✄ — — — — — — — — — — — — — 
 <p align="center">
     <img width="500" alt="1000106915" src="https://github.com/user-attachments/assets/a38f5ac6-7ff5-4f7b-a0e7-44d1617dbd88" />
 <p align="500">
-<img width="4096" alt="1000107102" src="https://github.com/user-attachments/assets/3fb90725-22df-4277-8764-83c4f323bba3" />
-<p align="center">
 arts posted in Instagram<3 check it out? 👀
