@@ -58,12 +58,4 @@ ${\text{\color{#D6AEFF} ✄ — — — — — — — — — — — — — 
 <p align="500">
 <img width="4096" alt="1000107102" src="https://github.com/user-attachments/assets/3fb90725-22df-4277-8764-83c4f323bba3" />
 <p align="center">
-<img width="500" alt="1000107061" src="https://github.com/user-attachments/assets/e9ed4961-ab5e-4387-bcc5-d275e0d2bcea" />
-<p align="center">
-<img width="500" alt="1000107060" src="https://github.com/user-attachments/assets/70fd8d60-bb8b-4f32-9a85-84539dafcc96" />
-<p align="center">
-This is my second Christmas with Rafayel and because of this it had become something meaningful for me, Rafayel was not only a comfort character for me but as someone I cherish as he was one of the reasons I achieved being who I was today. I dedicate this Christmas art to our first Christmas and for our love<3 
-<p align="center">
-Merry Christmas to everyone and I also wanted to thank Luc @kisses4mywaif for such a wonderful fan fict, it'll be my most comfort fan fict of RafaYii thank you so so much.
-<p align="center">
-    <img width="3300" height="4050" alt="1000106848" src="https://github.com/user-attachments/assets/0f9b361e-50c3-4cee-9230-0e8efa16a0f1" />
+arts posted in Instagram<3 check it out? 👀
