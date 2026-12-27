@@ -60,7 +60,7 @@
 <p align="center">
    <table> <tr> <td> <img <img width="300" alt="1000106899" src="https://github.com/user-attachments/assets/4e5fbec3-7fb1-4dd8-9556-495e15746a8c" /> <p align="center"> Mahal kita </td> <td> </p> <img width="300" alt="1000106907" src="https://github.com/user-attachments/assets/f5ec6ad3-0271-4f48-ab24-20ece9e9c514" /> <p align="center"> je t'aime aussi </p> </td> </tr></table>
 <p align="center">
- ${\text{\color{#D6AEFF} you were written in me before I ever learned your name,}}$ ${\text{\color{#D6AEFF}soulmate is too soft a word for the string that tied my heart}}$ ${\text{\color{#D6AEFF} to yours.}}$
+ <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=5500&pause=200&color=F7A2DD&width=700&height=100&lines=you+were+written+in+me+before+I+ever+learned+your+name%2C;soulmate+is+too+soft+a+word+for+the+string+that+tied;my+heart+to+yours." alt="Typing SVG" /></a>
 <p align="center">
 <img width="500" alt="1000099362" src="https://github.com/user-attachments/assets/23fafff7-bb8d-4787-8beb-edceeebd51b6" />
 <p align="center">
