@@ -60,8 +60,6 @@
 <p align="center">
  ${\text{\color{#D6AEFF} you were written in me before I ever learned your name,}}$ ${\text{\color{#D6AEFF}soulmate is too soft a word for the string that tied my heart}}$ ${\text{\color{#D6AEFF} to yours.}}$
 <p align="center">
-arts posted in Instagram<3 check it out? 👀
-<p align="center">
 <img width="500" alt="1000099362" src="https://github.com/user-attachments/assets/23fafff7-bb8d-4787-8beb-edceeebd51b6" />
 <p align="center">
     ${\text{\color{#FFACFC} Quote in pic from: @aesthtcfltr}}$
