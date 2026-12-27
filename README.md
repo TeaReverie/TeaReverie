@@ -1,8 +1,6 @@
 <p align="center">
     $\color{rgb(250, 189, 228)}{\textsf{✦ ೀ   𓋜 𓈒 ݁𝒻 𝒲ℯ𝓁𝒸ℴ𝓂ℯ 𝓉ℴ 𝓂𝓎 𝓈𝓉𝓊𝒹𝒾ℴ . ⊹ა᱖  .𖥔🩰}}$ 
 <p align="center">
-<img width="500" alt="1000099384" src="https://github.com/user-attachments/assets/8098bb03-a1f8-4933-bca4-057b0c12ffff" />
-<p align="center">
 <img width="500" alt="1000107654" src="https://github.com/user-attachments/assets/424133a2-91c5-4a59-80dc-be208394ba02" />
 <p align="center">
        : ・ෆ・┈・♡ ・┈・ෆ・ :
@@ -26,8 +24,8 @@
       <td> <img width="500" alt="1000107650" src="https://github.com/user-attachments/assets/248420f7-54f8-4ff3-a18a-5d29069b6fd8" /> </td>
       <td> <img width="500" alt="1000107626" src="https://github.com/user-attachments/assets/9619452e-f546-43b9-95c7-f5c8a492d72b" /> </td>
 </table>
-
-${\text{\color{#D6AEFF} ✄ — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — }}$ 
+<p align="center">
+<img width="1920" alt="4212acf357bb8ff2e1f6bc13b47bf8ae" src="https://github.com/user-attachments/assets/b9c06b58-cdbc-4945-b700-e8058e7dc383" 
   <div align="center">
   <div align="center">
 <details> <summary> ${\text{\color{#B6A7FF} 𝙱𝚘𝚞𝚗𝚍𝚊𝚛𝚒𝚎𝚜   }}$</summary>
@@ -57,8 +55,6 @@ ${\text{\color{#D6AEFF} ✄ — — — — — — — — — — — — — 
 </div>
 <p align="center">
         ₊˚ཐི( 🍰🖌️ ♡ 🐟🎨 )ཋྀ˚₊
-<p align="center">
-<img width="1920" alt="4212acf357bb8ff2e1f6bc13b47bf8ae" src="https://github.com/user-attachments/assets/b9c06b58-cdbc-4945-b700-e8058e7dc383"
 <p align="center">
    <table> <tr> <td> <img <img width="300" alt="1000106899" src="https://github.com/user-attachments/assets/4e5fbec3-7fb1-4dd8-9556-495e15746a8c" /> <p align="center"> Mahal kita </td> <td> </p> <img width="300" alt="1000106907" src="https://github.com/user-attachments/assets/f5ec6ad3-0271-4f48-ab24-20ece9e9c514" /> <p align="center"> je t'aime aussi </p> </td> </tr></table>
 <p align="center">
