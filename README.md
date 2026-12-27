@@ -3,9 +3,7 @@
 <p align="center">
 <img width="500" alt="1000099384" src="https://github.com/user-attachments/assets/8098bb03-a1f8-4933-bca4-057b0c12ffff" />
 <p align="center">
-<img width="500" alt="1000099362" src="https://github.com/user-attachments/assets/23fafff7-bb8d-4787-8beb-edceeebd51b6" />
-<p align="center">
-    ${\text{\color{#FFACFC} Quote in pic from: @aesthtcfltr}}$
+<img width="300" alt="1000107635" src="https://github.com/user-attachments/assets/3653a7da-26a3-48f0-8464-f2fa35d63757" />
 <p align="center">
        : ・ෆ・┈・♡ ・┈・ෆ・ :
 <p align="center">
@@ -19,14 +17,14 @@
       <table>
   <thead>
     <tr>
-      <th colspan="3">Section 1: <img width="500" alt="1000099395" src="https://github.com/user-attachments/assets/699db2fc-17b7-45d3-8c36-b1a44f663a7b" /> </th>
+      <th colspan="3"> <img width="500" alt="1000099395" src="https://github.com/user-attachments/assets/699db2fc-17b7-45d3-8c36-b1a44f663a7b" /> </th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td> <img width="300" alt="1000107624" src="https://github.com/user-attachments/assets/cb2a744b-15c5-463d-a571-1270058b9be1" /> </td>
-      <td> <img width="300" alt="1000107650" src="https://github.com/user-attachments/assets/248420f7-54f8-4ff3-a18a-5d29069b6fd8" /> </td>
-      <td> <img width="300" alt="1000107626" src="https://github.com/user-attachments/assets/9619452e-f546-43b9-95c7-f5c8a492d72b" /> </td>
+      <td> <img width="500" alt="1000107624" src="https://github.com/user-attachments/assets/cb2a744b-15c5-463d-a571-1270058b9be1" /> </td>
+      <td> <img width="500" alt="1000107650" src="https://github.com/user-attachments/assets/248420f7-54f8-4ff3-a18a-5d29069b6fd8" /> </td>
+      <td> <img width="500" alt="1000107626" src="https://github.com/user-attachments/assets/9619452e-f546-43b9-95c7-f5c8a492d72b" /> </td>
 </table>
 
 ${\text{\color{#D6AEFF} ✄ — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — }}$ 
@@ -67,3 +65,7 @@ ${\text{\color{#D6AEFF} ✄ — — — — — — — — — — — — — 
  ${\text{\color{#D6AEFF} you were written in me before I ever learned your name,}}$ ${\text{\color{#D6AEFF}soulmate is too soft a word for the string that tied my heart}}$ ${\text{\color{#D6AEFF} to yours.}}$
 <p align="center">
 arts posted in Instagram<3 check it out? 👀
+<p align="center">
+<img width="500" alt="1000099362" src="https://github.com/user-attachments/assets/23fafff7-bb8d-4787-8beb-edceeebd51b6" />
+<p align="center">
+    ${\text{\color{#FFACFC} Quote in pic from: @aesthtcfltr}}$
