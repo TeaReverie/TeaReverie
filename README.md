@@ -13,10 +13,22 @@
 <p align="center">
    <table> <tr> <td> <img width="1080" height="1838" alt="1000099393" src="https://github.com/user-attachments/assets/6280d36f-a953-4450-bd96-c9584b2b37eb" /> <p align="center"> Bushiagèn </td> <td> 𐙚𓏵𓏵𓏵𐙚 <h3> About Me </h3> <a href="https://mikyii-rafayel.straw.page" target="[M]"<strong>  ۶۟ৎ Μιƙყιι </strong></a> </p> <p> ₊˚︶︶ꔫ︶︶‌｡˚ </p> 𝐶ℎ𝑖𝑖, 𝑀𝑖𝑘𝑜, 𝑀𝑒𝑖, 𝐾𝑢𝑟𝑜, 𝑆𝑒𝑥𝑦, 𝐼𝑟𝑒𝑛𝑒, 𝑋𝑒𝑛𝑒, 𝑉𝑒𝑡ℎ, 𝐴𝑜𝑘𝑖, 𝐾𝑜𝑟𝑖, 𝐾ℎ𝑎𝑠, 𝑌𝑢𝑘𝑎, 𝐿𝑢𝑐, 𝐶𝑖𝑡𝑟𝑜𝑛, 𝑌𝑢𝑛𝑛𝑖𝑒, 𝐻𝑎𝑟𝑢, 𝐼z𝑢, 𝐹𝑎𝑡𝑒, & 𝐻𝑎𝑢 <p> ————✦————  <p> L𝑒𝑜𝑛, 𝑉𝑖𝑣𝑖, 𝐾𝑖𝑡𝑡𝑦, 𝐹𝑎𝑙𝑙, 𝑀𝑜𝑐ℎ𝑎, 𝑍𝑒𝑟𝑜, 𝑀𝑖𝑘𝑘𝑜, 𝑃𝑢𝑤𝑖𝑡𝑠, & 𝐾𝑒𝑣𝑣𝑦 </p> </p>  𐙚𓏵𓏵𓏵𐙚 </td> </tr></table>
 <p align="center">
-    <img width="500" alt="1000099395" src="https://github.com/user-attachments/assets/699db2fc-17b7-45d3-8c36-b1a44f663a7b" />
-<p align="center">
-   <img width="500" alt="1000099359" src="https://github.com/user-attachments/assets/b627083c-6585-4552-be91-ac1c25209086" />
-<p align="center">
+   <table>
+  <thead>
+    <tr>
+      <table>
+  <thead>
+    <tr>
+      <th colspan="3">Section 1: <img width="500" alt="1000099395" src="https://github.com/user-attachments/assets/699db2fc-17b7-45d3-8c36-b1a44f663a7b" /> </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td> <img width="300" alt="1000107624" src="https://github.com/user-attachments/assets/cb2a744b-15c5-463d-a571-1270058b9be1" /> </td>
+      <td> <img width="300" alt="1000107650" src="https://github.com/user-attachments/assets/248420f7-54f8-4ff3-a18a-5d29069b6fd8" /> </td>
+      <td> <img width="300" alt="1000107626" src="https://github.com/user-attachments/assets/9619452e-f546-43b9-95c7-f5c8a492d72b" /> </td>
+</table>
+
 ${\text{\color{#D6AEFF} ✄ — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — — }}$ 
   <div align="center">
   <div align="center">
