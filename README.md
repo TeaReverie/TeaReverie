@@ -7,9 +7,7 @@
 <p align="center">
       <a href="https://rafayii.straw.page" target="[M]"<strong> ⊱ 𝑹𝒂𝒇𝒂𝒀𝒊𝒊 </strong></a>  .𖥔.  <a href="https://www.instagram.com/tea_.reverie?stkn=MWk3cGtxdHlweGhvZQ==" target="[M]"<strong>  𝑰𝒏𝒔𝒕𝒂 </strong></a> .𖥔. <a href="https://mikyii.atabook.org/" target="[M]" <strong>  𝑨𝒕𝒂𝑩𝒐𝒐𝒌 ⊰ </strong></a>
 <p align="center">
-   <table> <tr> <td> <p align="center"> I want you to <img width="1500" alt="1000107666" src="https://github.com/user-attachments/assets/1ddf90d6-ba62-444e-890a-a8ba46989070" />
- <p align="center"> Me <p align="center"> <img width="1500" alt="1000107667" src="https://github.com/user-attachments/assets/31b0864a-1a43-414f-9fd1-97235d42eb6a" /> <p align="center"> Me <p align="center"> <img width="1500" alt="1000107664" src="https://github.com/user-attachments/assets/a399fab6-d642-4b24-b4a0-d17ffe246cb5" /> <p align="center"> Me
- </td> <td> 𐙚𓏵𓏵𓏵𐙚 <h3> About Me </h3> <a href="https://mikyii-rafayel.straw.page" target="[M]"<strong>  ۶۟ৎ Μιƙყιι </strong></a> </p> <p> ₊˚︶︶ꔫ︶︶‌｡˚ </p> 𝐶ℎ𝑖𝑖, 𝑀𝑖𝑘𝑜, 𝑀𝑒𝑖, 𝐾𝑢𝑟𝑜, 𝑆𝑒𝑥𝑦, 𝐼𝑟𝑒𝑛𝑒, 𝑋𝑒𝑛𝑒, 𝑉𝑒𝑡ℎ, 𝐴𝑜𝑘𝑖, 𝐾𝑜𝑟𝑖, 𝐾ℎ𝑎𝑠, 𝑌𝑢𝑘𝑎, 𝐿𝑢𝑐, 𝐶𝑖𝑡𝑟𝑜𝑛, 𝑌𝑢𝑛𝑛𝑖𝑒, 𝐻𝑎𝑟𝑢, 𝐼z𝑢, 𝐹𝑎𝑡𝑒, & 𝐻𝑎𝑢 <p> ————✦————  <p> L𝑒𝑜𝑛, 𝑉𝑖𝑣𝑖, 𝐾𝑖𝑡𝑡𝑦, 𝐹𝑎𝑙𝑙, 𝑀𝑜𝑐ℎ𝑎, 𝑍𝑒𝑟𝑜, 𝑀𝑖𝑘𝑘𝑜, 𝑃𝑢𝑤𝑖𝑡𝑠, & 𝐾𝑒𝑣𝑣𝑦 </p> </p>  𐙚𓏵𓏵𓏵𐙚 </td> </tr></table>
+   <table> <tr> <td> <p align="center"> I want you to <img width="1500" alt="1000107672" src="https://github.com/user-attachments/assets/ebca065d-1fc7-4d28-9ba2-a3ce39a763d6" /> </td> <td> 𐙚𓏵𓏵𓏵𐙚 <h3> About Me </h3> <a href="https://mikyii-rafayel.straw.page" target="[M]"<strong>  ۶۟ৎ Μιƙყιι </strong></a> </p> <p> ₊˚︶︶ꔫ︶︶‌｡˚ </p> 𝐶ℎ𝑖𝑖, 𝑀𝑖𝑘𝑜, 𝑀𝑒𝑖, 𝐾𝑢𝑟𝑜, 𝑆𝑒𝑥𝑦, 𝐼𝑟𝑒𝑛𝑒, 𝑋𝑒𝑛𝑒, 𝑉𝑒𝑡ℎ, 𝐴𝑜𝑘𝑖, 𝐾𝑜𝑟𝑖, 𝐾ℎ𝑎𝑠, 𝑌𝑢𝑘𝑎, 𝐿𝑢𝑐, 𝐶𝑖𝑡𝑟𝑜𝑛, 𝑌𝑢𝑛𝑛𝑖𝑒, 𝐻𝑎𝑟𝑢, 𝐼z𝑢, 𝐹𝑎𝑡𝑒, & 𝐻𝑎𝑢 <p> ————✦————  <p> L𝑒𝑜𝑛, 𝑉𝑖𝑣𝑖, 𝐾𝑖𝑡𝑡𝑦, 𝐹𝑎𝑙𝑙, 𝑀𝑜𝑐ℎ𝑎, 𝑍𝑒𝑟𝑜, 𝑀𝑖𝑘𝑘𝑜, 𝑃𝑢𝑤𝑖𝑡𝑠, & 𝐾𝑒𝑣𝑣𝑦 </p> </p>  𐙚𓏵𓏵𓏵𐙚 </td> </tr></table>
 <p align="center">
     : ・ෆ・┈・♡ ・┈・ෆ・ :
 <p align="center">
