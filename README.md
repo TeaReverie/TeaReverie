@@ -17,7 +17,7 @@
       <table>
   <thead>
     <tr>
-      <th colspan="3"> <img width="500" alt="1000099395" src="https://github.com/user-attachments/assets/699db2fc-17b7-45d3-8c36-b1a44f663a7b" /> </th>
+      <th colspan="3"> <img width="500" alt="1000107657" src="https://github.com/user-attachments/assets/ce7ff87b-b5cb-4052-849a-7a698e7f9bdb" /> </th>
     </tr>
   </thead>
   <tbody>
