@@ -3,7 +3,7 @@
 <p align="center">
 <img width="500" alt="1000099384" src="https://github.com/user-attachments/assets/8098bb03-a1f8-4933-bca4-057b0c12ffff" />
 <p align="center">
-<img width="300" alt="1000107635" src="https://github.com/user-attachments/assets/3653a7da-26a3-48f0-8464-f2fa35d63757" />
+<img width="500" alt="1000107654" src="https://github.com/user-attachments/assets/424133a2-91c5-4a59-80dc-be208394ba02" />
 <p align="center">
        : ・ෆ・┈・♡ ・┈・ෆ・ :
 <p align="center">
