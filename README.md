@@ -7,7 +7,8 @@
 <p align="center">
       <a href="https://rafayii.straw.page" target="[M]"<strong> ⊱ 𝑹𝒂𝒇𝒂𝒀𝒊𝒊 </strong></a>  .𖥔.  <a href="https://www.instagram.com/tea_.reverie?stkn=MWk3cGtxdHlweGhvZQ==" target="[M]"<strong>  𝑰𝒏𝒔𝒕𝒂 </strong></a> .𖥔. <a href="https://mikyii.atabook.org/" target="[M]" <strong>  𝑨𝒕𝒂𝑩𝒐𝒐𝒌 ⊰ </strong></a>
 <p align="center">
-   <table> <tr> <td> <img width="1080" height="1838" alt="1000099393" src="https://github.com/user-attachments/assets/6280d36f-a953-4450-bd96-c9584b2b37eb" /> <p align="center"> Bushiagèn </td> <td> 𐙚𓏵𓏵𓏵𐙚 <h3> About Me </h3> <a href="https://mikyii-rafayel.straw.page" target="[M]"<strong>  ۶۟ৎ Μιƙყιι </strong></a> </p> <p> ₊˚︶︶ꔫ︶︶‌｡˚ </p> 𝐶ℎ𝑖𝑖, 𝑀𝑖𝑘𝑜, 𝑀𝑒𝑖, 𝐾𝑢𝑟𝑜, 𝑆𝑒𝑥𝑦, 𝐼𝑟𝑒𝑛𝑒, 𝑋𝑒𝑛𝑒, 𝑉𝑒𝑡ℎ, 𝐴𝑜𝑘𝑖, 𝐾𝑜𝑟𝑖, 𝐾ℎ𝑎𝑠, 𝑌𝑢𝑘𝑎, 𝐿𝑢𝑐, 𝐶𝑖𝑡𝑟𝑜𝑛, 𝑌𝑢𝑛𝑛𝑖𝑒, 𝐻𝑎𝑟𝑢, 𝐼z𝑢, 𝐹𝑎𝑡𝑒, & 𝐻𝑎𝑢 <p> ————✦————  <p> L𝑒𝑜𝑛, 𝑉𝑖𝑣𝑖, 𝐾𝑖𝑡𝑡𝑦, 𝐹𝑎𝑙𝑙, 𝑀𝑜𝑐ℎ𝑎, 𝑍𝑒𝑟𝑜, 𝑀𝑖𝑘𝑘𝑜, 𝑃𝑢𝑤𝑖𝑡𝑠, & 𝐾𝑒𝑣𝑣𝑦 </p> </p>  𐙚𓏵𓏵𓏵𐙚 </td> </tr></table>
+   <table> <tr> <td> <p align="center"> I want you to <img width="1500" alt="1000107661" src="https://github.com/user-attachments/assets/a5cb5701-c022-4fc0-8c63-ed24524919ea" /> <p align="center"> Me <p align="center"> <img width="1500" alt="1000107660" src="https://github.com/user-attachments/assets/57d3d590-aad6-4a85-bd21-49a80d21b9d8" /> <p align="center"> Me <p align="center"> <img width="1500" alt="1000107663" src="https://github.com/user-attachments/assets/32f1bb41-4c48-40a0-a43e-c3deecc234fa" /> <p align="center"> Me
+ </td> <td> 𐙚𓏵𓏵𓏵𐙚 <h3> About Me </h3> <a href="https://mikyii-rafayel.straw.page" target="[M]"<strong>  ۶۟ৎ Μιƙყιι </strong></a> </p> <p> ₊˚︶︶ꔫ︶︶‌｡˚ </p> 𝐶ℎ𝑖𝑖, 𝑀𝑖𝑘𝑜, 𝑀𝑒𝑖, 𝐾𝑢𝑟𝑜, 𝑆𝑒𝑥𝑦, 𝐼𝑟𝑒𝑛𝑒, 𝑋𝑒𝑛𝑒, 𝑉𝑒𝑡ℎ, 𝐴𝑜𝑘𝑖, 𝐾𝑜𝑟𝑖, 𝐾ℎ𝑎𝑠, 𝑌𝑢𝑘𝑎, 𝐿𝑢𝑐, 𝐶𝑖𝑡𝑟𝑜𝑛, 𝑌𝑢𝑛𝑛𝑖𝑒, 𝐻𝑎𝑟𝑢, 𝐼z𝑢, 𝐹𝑎𝑡𝑒, & 𝐻𝑎𝑢 <p> ————✦————  <p> L𝑒𝑜𝑛, 𝑉𝑖𝑣𝑖, 𝐾𝑖𝑡𝑡𝑦, 𝐹𝑎𝑙𝑙, 𝑀𝑜𝑐ℎ𝑎, 𝑍𝑒𝑟𝑜, 𝑀𝑖𝑘𝑘𝑜, 𝑃𝑢𝑤𝑖𝑡𝑠, & 𝐾𝑒𝑣𝑣𝑦 </p> </p>  𐙚𓏵𓏵𓏵𐙚 </td> </tr></table>
 <p align="center">
    <table>
   <thead>
