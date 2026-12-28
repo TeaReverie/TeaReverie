@@ -32,16 +32,16 @@
   <div align="center">
 <details> <summary> ${\text{\color{#B6A7FF} 𝙱𝚘𝚞𝚗𝚍𝚊𝚛𝚒𝚎𝚜   }}$</summary>
 <p align="left">
-    .𖥔 Nonsharing yume to Rafayel (unless close/already friends) as I did not want to interact with toxic fans of his and nonsharing Rafayel yumes well I respect their choice and boundaries so I would rather not interact too (⁠´⁠；⁠ω⁠；⁠｀⁠)
+    .𖥔 I'm a nonsharing Rafayel so if you're a nonsharing too I would rather not interact too and respect boundaries, although I still am supportive of Rafayel girlies and yumes (if it makes sense I still interact but not often or too much) I prefer to only to interact if I'm interested unless close friends already (⁠´⁠；⁠ω⁠；⁠｀⁠)
 <p align="Left">
-.𖥔 I freely hide people to avoid unnecessary drama especially those who cannot be responsible to face us, let alone confront/reach out to me or my friends when a misunderstanding occured, as you chose to spread misinformation behind my back or my friends.
+.𖥔 I freely hide people to avoid unnecessary drama especially those who cannot be responsible to face me, let alone confront/reach out to me or my friends when a misunderstanding occured and chose to spread misinformation behind my back or my friends.
 <p align="Left">
+.𖥔 Do not interact if you hide/cut ties with my close friends for no reason just because I'm friends with them, And those who have lack of empathy or sympathy. I don't wanna drain myself trying to understand you.
+<p align="Left">
+.𖥔 Flins x Illuga, XiaoVen, ArleFuri, and DottoScara...Heavy DNI. One more thing, Rafayel x other LIs DNI unless close friend(s) but still proceed with caution because there's a chance I'll start being uncomfortable even if close sorry.
+<p align="left">
 .𖥔 (for people who I once saw as a friend.) Do not ever interact to me or think I'd reach out for more than twice or thrice. You are delusional enough to think of that knowing I do not stay for people who have done wrong things to me or my friends. especially for those who self pity, doing nothing to improve themselves as they rely on comfort from others for themselves to validate their mistakes and wrong actions. Don't think I am not aware you use my name for your own entertainment either, something to gossip about trying to make people have wrong assumptions of me. Use your free time to improve yourself rather than acting like a person who use their time for irrational things forever, unless that's actually what you do? Additionally for a SPECIFIC ex "friend" don't you think it's hypocrite you tell people not to copy and colorpick you yet you kept colorpicking mine? not to mention it's creepy stalking me after I just blocked and hide your main account permanently! you know who YOU are. 
 <p align="Left">
-.𖥔 Do not interact if you hide/cut ties with my close friends for no reason just because I'm friends with them. And those who have lack of empathy or sympathy, I don't wanna drain myself trying to understand you.
-<p align="Left">
-.𖥔 Flins x Illuga, XiaoVen, ArleFuri, and DottoScara...Heavy DNI. One more thing, Rafayel x other LIs DNI unless close friend(s) but still proceed with caution because there's a chance I'll start being uncomfortable even if close sorry
-<p align="center">
 </div>
 <p align="center">
 </div>
@@ -53,8 +53,19 @@
 <p align="left">
     ۶۟ৎ • I'm fine with supporting Rafayel girlies/yumes since despite being a nonsharing I still support others, I know it sounds confusing and doesn't make sense but to explain it: I like to support despite being a nonsharing but I'd rather not hear you talk about Rafayel 24/7... if that make sense...? idk but yeah just proceed with caution when interacting around me and we'll get along perfectly fine! but if you're a nonsharing too it's fine, you can block me if you don't wanna see me and I respect that.
 <p align="left">
-    ۶۟ৎ • I love and play Love And Deepspace, feel free to interact with me 🥹, I love interacting with other lads girlies but again don't be weird or start comparing which LI is better because I'll most likely won't talk to you much or worse, get block by me. I prefer our interactions light and respectful! I'm not really hard to get along with as long as you don't push boundaries
+    ۶۟ৎ • I love and play Love And Deepspace, feel free to interact with me 🥹, I love interacting with other lads girlies but again don't be werd or start comparing which LI is better because I'll most likely won't talk to you much or worse, get block by me. I prefer our interactions light and respectful! I'm not really hard to get along with as long as you don't push boundaries
+</div><p align="center">
 </div>
+<div align="center">
+  <details>
+    <summary> ${\text{\color{#B6A7FF} more }}$</summary>
+<p align="left">
+    ۶۟ৎ •
+<p align="left">
+    ۶۟ৎ •
+<p align="left">
+    ۶۟ৎ • 
+  </div>
 <p align="center">
         ₊˚ཐི( 🍰🖌️ ♡ 🐟🎨 )ཋྀ˚₊
 <p align="center">
