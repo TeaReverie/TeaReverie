@@ -71,14 +71,14 @@
     <th colspan="3"> comfort yumes </th>
   </tr>
   <tr>
-    <th>  </th>
-    <th> DilVana </th>
-    <th> Venthia 3</th>
+    <th> <img width="500" alt="1000106902" src="https://github.com/user-attachments/assets/f68f5a06-7059-4d58-ac7f-5b7330a0e90d" /> <p align="center"> PaintedSea </th>
+    <th> <img width="300" alt="1000088550" src="https://github.com/user-attachments/assets/75f73b6a-4dd8-468c-a95d-23fb8e92e2a6" /> <p align="center"> DarkRose </th>
+    <th> <img width="200" alt="1000107784" src="https://github.com/user-attachments/assets/a3e7abeb-24f5-4416-a6b7-1c5cba5b0c19" /> <p align="center"> AppleBlossom </th>
   </tr>
-  <tr>
-    <td> NatuHana </td>
-    <td> PuppetDove </td>
-    <td> Quillshot </td>
+ <tr>
+    <td> <img width="500" alt="1000107786" src="https://github.com/user-attachments/assets/227781e5-9c41-4e3f-9af0-11b3dedd06e7" /> <p align="center"> NatuHana </td>
+    <td> <img width="300" alt="1000107726" src="https://github.com/user-attachments/assets/fc995efc-523d-4190-949f-3159a0e5808b" /> <p align="center"> PuppetDove </td>
+    <td> <img width="300" alt="1000107785" src="https://github.com/user-attachments/assets/0c3d8257-54e4-4b16-bdea-6bee55b37ed6" /> <p align="center"> QuillShot </td>
   </tr>
   </tr>    
     <td> 👀 </td>
