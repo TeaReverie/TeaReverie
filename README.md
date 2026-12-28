@@ -65,3 +65,25 @@
 <img width="500" alt="1000099362" src="https://github.com/user-attachments/assets/23fafff7-bb8d-4787-8beb-edceeebd51b6" />
 <p align="center">
     ${\text{\color{#FFACFC} Quote in pic from: @aesthtcfltr}}$
+<p align="center">
+    <table>
+  <tr>
+    <th colspan="3"> comfort yumes </th>
+  </tr>
+  <tr>
+    <th>  </th>
+    <th> DilVana </th>
+    <th> Venthia 3</th>
+  </tr>
+  <tr>
+    <td> NatuHana </td>
+    <td> PuppetDove </td>
+    <td> Quillshot </td>
+  </tr>
+  </tr>    
+    <td> 👀 </td>
+    <td> 👀 </td>
+    <td> 👀 </td>
+  </tr>
+</table>
+<p align="center">
